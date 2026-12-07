@@ -64,6 +64,7 @@
       "ItemPileInvalidItemDropped": "Você não pode soltar este tipo de item nesta pilha de itens!",
       "VaultSameItemOrigin": "Você não pode soltar itens no cofre que se originam do próprio cofre!",
       "VaultNoGmItemSidebar": "Apenas Mestres podem soltar itens da barra lateral!",
+      "NoMerchantOwnership": "Você precisa ter a permissão do ator deste mercador para soltar itens nele — peça ao seu Mestre que lhe conceda essa permissão.",
       "LogEmpty": "O log para \"{actor_name}\" está vazio e não tem nada para exportar"
     },
     "Inspect": {
@@ -853,6 +854,10 @@
       "QuantityForPrice": {
         "Title": "Quantidade de item para atributo de preço",
         "Hint": "Aqui você pode configurar qual é o caminho do atributo para a quantidade de itens que você recebe pelo preço. Por exemplo, no sistema PF2e, há uma propriedade \"por\" nos itens, que determina a quantidade de itens que você obtém pelo preço do item, que é armazenado no atributo \"item.system.price.per\" do item, então você colocaria \"system.price.per\" nesta configuração."
+      },
+      "PreviewLevel": {
+        "Title": "Nível de Permissão da Janela de Pré-visualização de Item",
+        "Hint": "Isso configura o nível de permissão da janela de item exibida quando os jogadores clicam em itens presentes em pilhas de itens. Em alguns sistemas, a descrição só fica visível quando o nível está definido como \"Observer\", enquanto a configuração \"Limited\" é adequada para a maioria dos sistemas."
       },
       "Currencies": {
         "Title": "Moedas",
